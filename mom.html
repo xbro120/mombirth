@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>禅心，生日快乐</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+      background: linear-gradient(180deg, #fff0f5, #ffe4ec);
+      color: #5a3b42;
+      text-align: center;
+      padding: 30px 20px;
+    }
+
+    .card {
+      max-width: 480px;
+      margin: auto;
+      background: white;
+      border-radius: 20px;
+      padding: 25px 20px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    }
+
+    h1 {
+      font-size: 26px;
+      color: #d25c84;
+      margin-bottom: 10px;
+    }
+
+    .text {
+      font-size: 16px;
+      line-height: 1.9;
+      white-space: pre-line;
+      margin-top: 20px;
+    }
+
+    .btn {
+      margin-top: 25px;
+      padding: 12px 20px;
+      border-radius: 999px;
+      border: none;
+      background: #ff8fb1;
+      color: white;
+      font-size: 15px;
+    }
+
+    .footer {
+      margin-top: 25px;
+      font-size: 15px;
+      color: #888;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <h1>禅心，生日快乐 🎂</h1>
+
+    <div class="text">
+禅心，生日快乐。
+
+谢谢你一直以来的照顾和付出。
+很多话我平常没有说，但我一直都记在心里。
+
+希望新的一岁，你可以平安、健康、开心，
+少一点辛苦，多一点被爱。
+
+虽然我不一定一直在你身边，
+但我一直都很爱你。
+
+今天只要开心就好。
+    </div>
+
+    <button class="btn" onclick="showMsg()">点我一下</button>
+
+    <div class="footer" id="msg">（点一下有惊喜）</div>
+  </div>
+
+  <script>
+    function showMsg(){
+      document.getElementById('msg').innerText = '禅心，谢谢你把我带来这个世界，以后换我慢慢照顾你。——Roy ❤️';
+    }
+  </script>
+
+</body>
+</html>
